@@ -1,0 +1,15 @@
+C:\Users\PC\Documents\bunicheva-project\bin\Debug\net10.0\bunicheva-project.exe
+C:\Users\PC\Documents\bunicheva-project\bin\Debug\net10.0\bunicheva-project.deps.json
+C:\Users\PC\Documents\bunicheva-project\bin\Debug\net10.0\bunicheva-project.runtimeconfig.json
+C:\Users\PC\Documents\bunicheva-project\bin\Debug\net10.0\bunicheva-project.dll
+C:\Users\PC\Documents\bunicheva-project\bin\Debug\net10.0\bunicheva-project.pdb
+C:\Users\PC\Documents\bunicheva-project\obj\Debug\net10.0\bunicheva-project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Documents\bunicheva-project\obj\Debug\net10.0\bunicheva-project.AssemblyInfoInputs.cache
+C:\Users\PC\Documents\bunicheva-project\obj\Debug\net10.0\bunicheva-project.AssemblyInfo.cs
+C:\Users\PC\Documents\bunicheva-project\obj\Debug\net10.0\bunicheva-project.csproj.CoreCompileInputs.cache
+C:\Users\PC\Documents\bunicheva-project\obj\Debug\net10.0\bunicheva-project.sourcelink.json
+C:\Users\PC\Documents\bunicheva-project\obj\Debug\net10.0\bunicheva-project.dll
+C:\Users\PC\Documents\bunicheva-project\obj\Debug\net10.0\refint\bunicheva-project.dll
+C:\Users\PC\Documents\bunicheva-project\obj\Debug\net10.0\bunicheva-project.pdb
+C:\Users\PC\Documents\bunicheva-project\obj\Debug\net10.0\bunicheva-project.genruntimeconfig.cache
+C:\Users\PC\Documents\bunicheva-project\obj\Debug\net10.0\ref\bunicheva-project.dll
